@@ -1,0 +1,26 @@
+/* Global responsive helpers */
+html, body, #root {
+  height: 100%;
+}
+
+/* Ensure media scales within containers */
+img, svg, video, canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Utility helpers for safe area paddings (used on devices with notches) */
+.safe-x {
+  padding-left: max(1rem, env(safe-area-inset-left));
+  padding-right: max(1rem, env(safe-area-inset-right));
+}
+
+.safe-t {
+  padding-top: max(1rem, env(safe-area-inset-top));
+}
+
+.safe-b {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+
